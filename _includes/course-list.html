@@ -1,25 +1,26 @@
 <ul class="record-list">
   {% for course in site.data.courses %}
     <li>
+      {% if course.url contains "://" %}
+        {% assign course_href = course.url %}
+      {% else %}
+        {% assign course_href = course.path | relative_url %}
+      {% endif %}
       <span class="code">{{ course.code }}</span>
       <div>
         {% if include.compact %}
-          <h3 class="course-title"><a href="{{ course.path | relative_url }}">{{ course.title }}</a></h3>
+          <h3 class="course-title"><a href="{{ course_href }}">{{ course.title }}</a></h3>
         {% else %}
-          <h2 class="course-title"><a href="{{ course.path | relative_url }}">{{ course.title }}</a></h2>
+          <h2 class="course-title"><a href="{{ course_href }}">{{ course.title }}</a></h2>
         {% endif %}
         <p class="local" lang="vi">{{ course.title_vi }}</p>
         {% if course.description %}
           <p>{{ course.description }}</p>
         {% endif %}
         {% if course.url %}
-          <p class="course-links">
-            {% if course.url contains "://" %}
-              <a href="{{ course.url }}">Published course site</a>
-            {% else %}
-              <a href="{{ course.url | relative_url }}">Course page</a>
-            {% endif %}
-          </p>
+          {% unless course.url contains "://" %}
+            <p class="course-links"><a href="{{ course.url | relative_url }}">Course page</a></p>
+          {% endunless %}
         {% endif %}
         {% if course.semesters and course.semesters.size > 0 %}
           <ul class="semester-list">

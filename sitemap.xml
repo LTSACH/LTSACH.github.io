@@ -6,7 +6,7 @@ layout: null
 {% for entry in site.pages %}
 {% assign loc = entry.url | remove: "index.html" %}
 {% if loc == "" %}{% assign loc = "/" %}{% endif %}
-{% unless loc contains ".xml" or loc contains "404" %}
+{% unless loc contains ".xml" or loc contains "404" or entry.sitemap == false %}
   <url><loc>{{ loc | absolute_url }}</loc></url>
 {% endunless %}
 {% endfor %}
