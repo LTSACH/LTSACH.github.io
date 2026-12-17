@@ -1,0 +1,8 @@
+<ol class="timeline">
+  {% for item in site.data.profile.education %}
+    <li>
+      <span class="year">{{ item.year }}</span>
+      <span><strong>{{ item.credential }}</strong>, {{ item.school }}</span>
+    </li>
+  {% endfor %}
+</ol>

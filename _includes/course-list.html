@@ -1,0 +1,57 @@
+<ul class="record-list">
+  {% for course in site.data.courses %}
+    <li>
+      <span class="code">{{ course.code }}</span>
+      <div>
+        {% if include.compact %}
+          <h3 class="course-title"><a href="{{ course.path | relative_url }}">{{ course.title }}</a></h3>
+        {% else %}
+          <h2 class="course-title"><a href="{{ course.path | relative_url }}">{{ course.title }}</a></h2>
+        {% endif %}
+        <p class="local" lang="vi">{{ course.title_vi }}</p>
+        {% if course.description %}
+          <p>{{ course.description }}</p>
+        {% endif %}
+        {% if course.url %}
+          <p class="course-links">
+            {% if course.url contains "://" %}
+              <a href="{{ course.url }}">Published course site</a>
+            {% else %}
+              <a href="{{ course.url | relative_url }}">Course page</a>
+            {% endif %}
+          </p>
+        {% endif %}
+        {% if course.semesters and course.semesters.size > 0 %}
+          <ul class="semester-list">
+            {% for semester in course.semesters %}
+              <li>
+                {% if semester.url contains "://" %}
+                  <a href="{{ semester.url }}">{{ semester.term }}</a>
+                {% elsif semester.url %}
+                  <a href="{{ semester.url | relative_url }}">{{ semester.term }}</a>
+                {% else %}
+                  {{ semester.term }}
+                {% endif %}
+              </li>
+            {% endfor %}
+          </ul>
+        {% endif %}
+        {% if course.resources and course.resources.size > 0 %}
+          <ul class="semester-list">
+            {% for resource in course.resources %}
+              <li>
+                {% if resource.url contains "://" %}
+                  <a href="{{ resource.url }}">{{ resource.label }}</a>
+                {% elsif resource.url %}
+                  <a href="{{ resource.url | relative_url }}">{{ resource.label }}</a>
+                {% else %}
+                  {{ resource.label }}
+                {% endif %}
+              </li>
+            {% endfor %}
+          </ul>
+        {% endif %}
+      </div>
+    </li>
+  {% endfor %}
+</ul>

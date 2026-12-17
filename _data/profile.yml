@@ -1,0 +1,55 @@
+name_vi: Lê Thành Sách
+name_en: Thanh-Sach Le
+degree: Ph.D.
+position: Lecturer
+faculty: Faculty of Computer Science and Engineering
+university: Ho Chi Minh City University of Technology
+university_short: HCMUT
+system: Vietnam National University Ho Chi Minh City
+system_short: VNU-HCM
+email: ltsach@hcmut.edu.vn
+orcid: "0000-0001-5526-7085"
+orcid_url: https://orcid.org/0000-0001-5526-7085
+scopus: "35233732000"
+scopus_url: https://www.scopus.com/authid/detail.uri?authorId=35233732000
+scholar: kHuYeWEAAAAJ
+scholar_url: https://scholar.google.com/citations?user=kHuYeWEAAAAJ
+github: LTSACH
+github_url: https://github.com/LTSACH
+faculty_url: https://cse.hcmut.edu.vn/
+portrait: /assets/images/profile.png
+portrait_alt: Portrait of Thanh-Sach Le
+focus: Computer Vision · Multimodal AI · Deep Learning
+roles:
+  - en: Head of the AI Group
+    vi: Tổ trưởng tổ AI
+  - en: Leader of the AI and Applications Research Group
+    vi: Trưởng nhóm nghiên cứu AI and Applications
+  - en: In charge of the university Data Science Laboratory
+    vi: Phụ trách PTN Khoa học Dữ liệu của trường
+positions:
+  - title: Lecturer
+    unit: Faculty of Computer Science and Engineering, Ho Chi Minh City University of Technology, Vietnam National University Ho Chi Minh City
+leadership:
+  - en: Head of the AI Group
+    vi: Tổ trưởng tổ AI
+    unit: Faculty of Computer Science and Engineering
+  - en: Leader of the AI and Applications Research Group
+    vi: Trưởng nhóm nghiên cứu AI and Applications
+  - en: In charge of the university Data Science Laboratory
+    vi: Phụ trách PTN Khoa học Dữ liệu của trường
+    unit: Ho Chi Minh City University of Technology
+education:
+  - year: 1998
+    credential: Bachelor’s degree
+    school: Ho Chi Minh City University of Technology (HCMUT)
+  - year: 2007
+    credential: Master’s degree
+    school: King Mongkut’s Institute of Technology Ladkrabang (KMITL), Thailand
+  - year: 2010
+    credential: Ph.D.
+    school: Tokai University, Japan
+bio:
+  - "Dr. Thanh-Sach Le is a lecturer in the Faculty of Computer Science and Engineering at Ho Chi Minh City University of Technology (HCMUT), Vietnam National University Ho Chi Minh City (VNU-HCM), Vietnam. He leads the AI Group and the AI and Applications research group, and is in charge of the university’s Data Science Laboratory."
+  - "He received his bachelor’s degree from HCMUT in 1998, his master’s degree from King Mongkut’s Institute of Technology Ladkrabang (KMITL), Thailand, in 2007, and his Ph.D. from Tokai University, Japan, in 2010. His research spans image processing, computer vision, machine learning, and deep learning, with applications in medical imaging, security and surveillance, and intelligent transportation systems."
+  - "His current research interests include deep learning, foundation models, multimodal AI, and data visualization. He is particularly interested in developing and deploying AI systems for real-world applications, including video analytics and medical image analysis."

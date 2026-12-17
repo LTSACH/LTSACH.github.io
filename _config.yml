@@ -1,0 +1,16 @@
+title: Thanh-Sach Le
+url: https://ltsach.github.io
+baseurl: ""
+lang: en
+markdown: kramdown
+
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor
+  - .bundle
+  - .gitignore
+  - node_modules
+
+defaults: []

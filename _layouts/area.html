@@ -1,0 +1,52 @@
+---
+layout: default
+---
+{% assign area = nil %}
+{% for item in site.data.research %}
+  {% if item.id == page.area %}
+    {% assign area = item %}
+  {% endif %}
+{% endfor %}
+<article class="page page-wide">
+  <p class="crumb"><a href="{{ '/research/' | relative_url }}">Research</a></p>
+  <header class="page-intro">
+    <h1>{{ area.title }}</h1>
+  </header>
+  <div class="prose">
+    <p>{{ area.description }}</p>
+  </div>
+  {% if area.topics %}
+    <h2>Topics</h2>
+    <ul class="topics">
+      {% for topic in area.topics %}
+        <li>{{ topic }}</li>
+      {% endfor %}
+    </ul>
+  {% endif %}
+  {% if area.projects and area.projects.size > 0 %}
+    <h2>Projects</h2>
+    <ul>
+      {% for project in area.projects %}
+        <li>
+          {% if project.url %}
+            <a href="{{ project.url }}">{{ project.title }}</a>
+          {% else %}
+            {{ project.title }}
+          {% endif %}
+          {% if project.summary %}<span class="muted"> — {{ project.summary }}</span>{% endif %}
+        </li>
+      {% endfor %}
+    </ul>
+  {% endif %}
+  {% if area.publications and area.publications.size > 0 %}
+    <h2>Related publications</h2>
+    <div class="pub-list">
+      {% assign pubs = site.data.publications | sort: "order" %}
+      {% for pub in pubs %}
+        {% if area.publications contains pub.id %}
+          {% include publication-card.html %}
+        {% endif %}
+      {% endfor %}
+    </div>
+  {% endif %}
+</article>

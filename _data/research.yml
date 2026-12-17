@@ -1,0 +1,90 @@
+- id: computer-vision
+  title: Computer Vision
+  url: /research/computer-vision/
+  highlight: true
+  summary: Image processing and computer vision, from stereo geometry and camera calibration to face representation, super-resolution, and depth estimation.
+  description: Research in this area covers image processing, computer vision, machine learning, and deep learning. Published work includes joint depth and segmentation, face representation and recognition, face super-resolution, person re-identification, stereo disparity, road-profile extraction, detection of cars from images, camera calibration, and 3D heritage surface reconstruction.
+  topics:
+    - Image processing
+    - Computer vision
+    - Machine learning
+    - Deep learning
+    - Face representation
+    - Super-resolution
+    - Stereo vision
+  projects: []
+  publications:
+    - ds2net-2026
+    - reid-attention-2026
+    - qcface-2026
+    - face-sr-2025
+    - multibranch-2025
+    - adversarial-sr-lpr-2024
+    - human-parsing-2024
+    - camera-nerf-2024
+    - heritage-holes-2024
+    - car-backview-2014
+    - disparity-2009
+    - road-profile-2009
+
+- id: medical-imaging
+  title: Medical Image Analysis
+  url: /research/medical-imaging/
+  highlight: true
+  summary: Medical image analysis for CT and fundus images, including organ segmentation and vessel segmentation.
+  description: Applications include medical imaging and medical image analysis. Published work includes abdominal CT segmentation, liver segmentation in CT, fundus retinal vessel segmentation, and positional encoding for medical image segmentation.
+  topics:
+    - Medical image analysis
+    - CT segmentation
+    - Fundus imaging
+  projects: []
+  publications:
+    - unetr-abdomen-2026
+    - sam-fundus-2026
+    - gpe-medical-2026
+    - liver-segmentation-2014
+
+- id: multimodal-ai
+  title: Multimodal AI
+  url: /research/multimodal-ai/
+  highlight: true
+  summary: Multimodal and multi-task models for spatial reasoning, with a current interest in foundation models.
+  description: Current interests include foundation models and multimodal AI. Published work includes multimodal and multi-task fusion for spatial reasoning, and spatial intelligence for warehouse environments.
+  topics:
+    - Multimodal AI
+    - Foundation models
+    - Spatial reasoning
+  projects: []
+  publications:
+    - warehouse-gnn-2026
+    - spatial-reasoning-2025
+
+- id: video-analytics
+  title: Intelligent Video Analytics
+  url: /research/video-analytics/
+  highlight: true
+  summary: Video analytics for security, surveillance, and intelligent transportation, including person re-identification and human parsing.
+  description: Applications include security, surveillance, intelligent transportation, and video analytics. Published work includes person re-identification, multi-human parsing, detection of the back-view of cars, and super-resolution combined with license plate recognition.
+  topics:
+    - Video analytics
+    - Security and surveillance
+    - Intelligent transportation
+  projects: []
+  publications:
+    - reid-attention-2026
+    - adversarial-sr-lpr-2024
+    - human-parsing-2024
+    - car-backview-2014
+    - road-profile-2009
+
+- id: data-visualization
+  title: Data Visualization
+  url: /research/data-visualization/
+  highlight: false
+  summary: A current interest in data visualization, alongside deploying AI systems for real-world applications.
+  description: Data visualization is a current research interest, alongside developing and deploying AI systems for real-world applications.
+  topics:
+    - Data visualization
+    - Real-world AI systems
+  projects: []
+  publications: []

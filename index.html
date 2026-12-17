@@ -1,0 +1,84 @@
+---
+layout: default
+title: Thanh-Sach Le
+description: Thanh-Sach Le is a lecturer in the Faculty of Computer Science and Engineering at Ho Chi Minh City University of Technology, VNU-HCM. He leads the AI Group and the AI and Applications research group, and is in charge of the university Data Science Laboratory.
+---
+{% assign profile = site.data.profile %}
+<section class="hero wrap" aria-labelledby="name">
+  <div>
+    <h1 id="name">{{ profile.name_en }}, {{ profile.degree }}</h1>
+    <p class="pubname">{{ profile.name_vi }}</p>
+    <p class="focus">{{ profile.focus }}</p>
+    <p class="affiliation">{{ profile.position }}, {{ profile.faculty }}<br>
+    {{ profile.university }}, {{ profile.system }}</p>
+    <ul class="roles">
+      {% for role in profile.roles %}
+        <li>{{ role.en }} <span lang="vi">{{ role.vi }}</span></li>
+      {% endfor %}
+    </ul>
+    <p class="links">
+      <a href="mailto:{{ profile.email }}">Email</a>
+      <a href="{{ profile.orcid_url }}" rel="me">ORCID</a>
+      <a href="{{ profile.scopus_url }}" rel="me">Scopus</a>
+      <a href="{{ profile.scholar_url }}" rel="me">Google Scholar</a>
+      <a href="{{ profile.github_url }}" rel="me">GitHub</a>
+    </p>
+  </div>
+  <figure class="portrait">
+    <img src="{{ profile.portrait | relative_url }}" width="480" height="480" alt="{{ profile.portrait_alt }}">
+  </figure>
+</section>
+
+<section class="band" aria-labelledby="research-heading">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 id="research-heading">Research</h2>
+      <a href="{{ '/research/' | relative_url }}">All research</a>
+    </div>
+    <div class="cards">
+      {% for area in site.data.research %}
+        {% if area.highlight %}
+          <article class="card">
+            <h3><a href="{{ area.url | relative_url }}">{{ area.title }}</a></h3>
+            <p>{{ area.summary }}</p>
+          </article>
+        {% endif %}
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="band" aria-labelledby="publications-heading">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 id="publications-heading">Selected publications</h2>
+      <a href="{{ '/publications/' | relative_url }}">View all publications</a>
+    </div>
+    <div class="pub-list">
+      {% assign pubs = site.data.publications | sort: "order" %}
+      {% for pub in pubs %}
+        {% if pub.selected %}
+          {% include publication-card.html %}
+        {% endif %}
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="band" aria-labelledby="teaching-heading">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 id="teaching-heading">Teaching</h2>
+      <a href="{{ '/teaching/' | relative_url }}">View all courses</a>
+    </div>
+    {% include course-list.html compact=true %}
+  </div>
+</section>
+
+<section class="band" aria-labelledby="contact-heading">
+  <div class="wrap contact-strip">
+    <h2 id="contact-heading">Contact</h2>
+    <p><a href="mailto:{{ profile.email }}">{{ profile.email }}</a></p>
+    <p><a href="{{ '/contact/' | relative_url }}">Contact details</a></p>
+  </div>
+</section>

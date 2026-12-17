@@ -1,0 +1,56 @@
+---
+layout: page
+title: Publications
+wide: true
+description: Journal articles and conference papers by Thanh-Sach Le, lecturer at Ho Chi Minh City University of Technology.
+script: /assets/js/publications.js
+---
+{% assign profile = site.data.profile %}
+{% assign pubs = site.data.publications | sort: "order" %}
+<p class="lede">Selected journal articles and recent conference papers, as recorded in the curriculum vitae. A fuller list is on <a href="{{ profile.orcid_url }}">ORCID {{ profile.orcid }}</a> and <a href="{{ profile.scholar_url }}">Google Scholar</a>.</p>
+
+<style>
+{% assign seen_css = "" %}
+{% for pub in pubs %}
+{% unless seen_css contains pub.year %}
+body:has(#year-{{ pub.year }}:checked) .pub:not([data-year="{{ pub.year }}"]) { display: none; }
+{% assign seen_css = seen_css | append: pub.year | append: "," %}
+{% endunless %}
+{% endfor %}
+</style>
+
+<div class="filters">
+  <fieldset>
+    <legend>Type</legend>
+    <input class="filter" type="radio" name="pub-type" id="type-all" checked>
+    <label class="chip" for="type-all">All</label>
+    <input class="filter" type="radio" name="pub-type" id="type-journal">
+    <label class="chip" for="type-journal">Journal</label>
+    <input class="filter" type="radio" name="pub-type" id="type-conference">
+    <label class="chip" for="type-conference">Conference</label>
+  </fieldset>
+  <fieldset>
+    <legend>Year</legend>
+    <input class="filter" type="radio" name="pub-year" id="year-all" checked>
+    <label class="chip" for="year-all">All</label>
+    {% assign seen = "" %}
+    {% for pub in pubs %}
+      {% unless seen contains pub.year %}
+        <input class="filter" type="radio" name="pub-year" id="year-{{ pub.year }}">
+        <label class="chip" for="year-{{ pub.year }}">{{ pub.year }}</label>
+        {% assign seen = seen | append: pub.year | append: "," %}
+      {% endunless %}
+    {% endfor %}
+  </fieldset>
+  <div class="search">
+    <label for="pub-search">Search</label>
+    <input id="pub-search" type="search" placeholder="Title, author, or venue" autocomplete="off">
+  </div>
+</div>
+
+<h2 class="section-label">Publication list</h2>
+<div class="pub-list">
+  {% for pub in pubs %}
+    {% include publication-card.html %}
+  {% endfor %}
+</div>

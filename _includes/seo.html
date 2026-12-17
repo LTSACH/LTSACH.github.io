@@ -1,0 +1,57 @@
+{% assign profile = site.data.profile %}
+{% assign canon = page.url | remove: "index.html" %}
+{% if canon == "" or canon == "/" %}
+  {% assign canon = "/" %}
+{% endif %}
+{% assign page_title = page.title | default: profile.name_en %}
+{% if canon == "/" %}
+  {% assign full_title = profile.name_en | append: " · " | append: profile.name_vi %}
+{% else %}
+  {% assign full_title = page_title | append: " · " | append: profile.name_en %}
+{% endif %}
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ full_title }}</title>
+{% if page.description %}
+  <meta name="description" content="{{ page.description }}">
+{% endif %}
+<link rel="canonical" href="{{ canon | absolute_url }}">
+<meta property="og:title" content="{{ full_title }}">
+{% if page.description %}
+  <meta property="og:description" content="{{ page.description }}">
+{% endif %}
+<meta property="og:type" content="{% if canon == '/' %}profile{% else %}website{% endif %}">
+<meta property="og:url" content="{{ canon | absolute_url }}">
+<meta property="og:image" content="{{ profile.portrait | absolute_url }}">
+<meta name="twitter:card" content="summary">
+{% if canon == "/" %}
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": {{ profile.name_en | jsonify }},
+    "alternateName": {{ profile.name_vi | jsonify }},
+    "honorificSuffix": {{ profile.degree | jsonify }},
+    "jobTitle": {{ profile.position | jsonify }},
+    "email": {{ profile.email | jsonify }},
+    "url": {{ "/" | absolute_url | jsonify }},
+    "image": {{ profile.portrait | absolute_url | jsonify }},
+    "sameAs": [
+      {{ profile.orcid_url | jsonify }},
+      {{ profile.scopus_url | jsonify }},
+      {{ profile.scholar_url | jsonify }},
+      {{ profile.github_url | jsonify }}
+    ],
+    "affiliation": {
+      "@type": "CollegeOrUniversity",
+      "name": {{ profile.university | append: ", " | append: profile.system | jsonify }},
+      "url": {{ profile.faculty_url | jsonify }}
+    },
+    "alumniOf": [
+      {% for item in profile.education %}
+        {"@type": "CollegeOrUniversity", "name": {{ item.school | jsonify }}}{% unless forloop.last %},{% endunless %}
+      {% endfor %}
+    ]
+  }
+  </script>
+{% endif %}

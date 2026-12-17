@@ -1,0 +1,31 @@
+<article class="pub" data-type="{{ pub.type }}" data-year="{{ pub.year }}">
+  <p class="pub-kicker">{{ pub.type }} · {{ pub.year }}</p>
+  <h3 class="pub-title">
+    {% if pub.doi %}
+      <a href="https://doi.org/{{ pub.doi }}">{{ pub.title }}</a>
+    {% elsif pub.url %}
+      <a href="{{ pub.url }}">{{ pub.title }}</a>
+    {% else %}
+      {{ pub.title }}
+    {% endif %}
+  </h3>
+  <p class="pub-authors">
+    {%- for author in pub.authors -%}
+      {%- unless forloop.first -%}
+        {%- if forloop.last -%}
+          {%- if pub.authors.size > 2 -%}, and {% else %} and {% endif -%}
+        {%- else -%}, {% endif -%}
+      {%- endunless -%}
+      {%- if author.self -%}<span class="me">{{ author.name }}</span>{%- else -%}{{ author.name }}{%- endif -%}
+    {%- endfor -%}
+  </p>
+  <p class="pub-venue">{{ pub.venue }}, {{ pub.year }}.</p>
+  {% if pub.doi or pub.url or pub.code or pub.project %}
+    <p class="pub-links">
+      {% if pub.doi %}<a href="https://doi.org/{{ pub.doi }}">DOI</a>{% endif %}
+      {% if pub.url %}<a href="{{ pub.url }}">{{ pub.url_label | default: "Paper" }}</a>{% endif %}
+      {% if pub.code %}<a href="{{ pub.code }}">Code</a>{% endif %}
+      {% if pub.project %}<a href="{{ pub.project }}">Project</a>{% endif %}
+    </p>
+  {% endif %}
+</article>

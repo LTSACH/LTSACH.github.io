@@ -1,0 +1,16 @@
+{% assign profile = site.data.profile %}
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <p>{{ profile.faculty }}<br>
+    {{ profile.university }}<br>
+    {{ profile.system }}</p>
+    <p class="footer-links">
+      <a href="mailto:{{ profile.email }}">Email</a>
+      <a href="{{ profile.orcid_url }}" rel="me">ORCID</a>
+      <a href="{{ profile.scopus_url }}" rel="me">Scopus</a>
+      <a href="{{ profile.scholar_url }}" rel="me">Google Scholar</a>
+      <a href="{{ profile.github_url }}" rel="me">GitHub</a>
+    </p>
+    <p>© {{ profile.name_en }}</p>
+  </div>
+</footer>

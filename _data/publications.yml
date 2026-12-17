@@ -1,0 +1,240 @@
+- id: unetr-abdomen-2026
+  title: "Boundary- and Topology-Aware Learning for Abdominal CT Segmentation via Gated UNETR++ and Sobel-Weighted Cross Entropy"
+  authors:
+    - name: T.-S. Le
+      self: true
+    - name: T.-T. Huynh
+  year: 2026
+  order: "01"
+  type: conference
+  venue: "ICCCI, LNCS 16909, pp. 330–343"
+  doi: "10.1007/978-3-032-36871-3_23"
+  selected: true
+
+- id: ds2net-2026
+  title: "DS²Net: Joint Depth and Segmentation Learning with Synthetic Supervision"
+  authors:
+    - name: C.-T. Cao
+    - name: T.-D. Le
+    - name: D.-K. Mai-Ton
+    - name: T.-S. Le
+      self: true
+  year: 2026
+  order: "02"
+  type: conference
+  venue: "ICCCI, LNCS 16909, pp. 198–210"
+  doi: "10.1007/978-3-032-36871-3_14"
+  selected: true
+
+- id: reid-attention-2026
+  title: "A Comparative Study of Attention Mechanisms for Lightweight Person Re-Identification"
+  authors:
+    - name: T.-S. Le
+      self: true
+    - name: H.-N. Vo-Hoang
+  year: 2026
+  order: "03"
+  type: conference
+  venue: "ICCCI, LNCS 16909, pp. 211–225"
+  doi: "10.1007/978-3-032-36871-3_15"
+  selected: true
+
+- id: sam-fundus-2026
+  title: "Parameter-Efficient Adaptation of Segment Anything Model for Fundus Retinal Vessel Segmentation"
+  authors:
+    - name: L.-D.-L. Ta
+    - name: T.-S. Le
+      self: true
+  year: 2026
+  order: "04"
+  type: conference
+  venue: "CSoNet, Ho Chi Minh City. Accepted"
+  url: "https://csonet-conf.github.io/csonet26/index.php/accepted-papers/index.html"
+  url_label: Accepted papers
+  selected: true
+
+- id: gpe-medical-2026
+  title: "Global Positional Encoding and Its Application in Medical Image Segmentation"
+  authors:
+    - name: Minh-Quy Le
+    - name: T.-S. Le
+      self: true
+  year: 2026
+  order: "05"
+  type: conference
+  venue: "MTAI, LNCS 16354, pp. 448–459"
+  doi: "10.1007/978-981-95-4960-3_36"
+  selected: false
+
+- id: warehouse-gnn-2026
+  title: "Enhancing Region Features for Spatial Intelligence in Warehouses: Transformer or GNN?"
+  authors:
+    - name: Van-Minh Dang
+    - name: T.-S. Le
+      self: true
+  year: 2026
+  order: "06"
+  type: conference
+  venue: "MTAI, LNCS 16355, pp. 177–188"
+  doi: "10.1007/978-981-95-4963-4_15"
+  selected: false
+
+- id: qcface-2026
+  title: "QCFace: Image Quality Control for Boosting Face Representation & Recognition"
+  authors:
+    - name: Ngo-Duc-Phuong Doan-Ngo
+    - name: T.-D. Diep
+    - name: T. Nguyen-Duc
+    - name: T.-S. Le
+      self: true
+    - name: Nam Thoai
+  year: 2026
+  order: "07"
+  type: conference
+  venue: "WACV, pp. 1501–1511"
+  doi: "10.1109/WACV61042.2026.00152"
+  selected: true
+
+- id: spatial-reasoning-2025
+  title: "Multimodal and Multi-task Fusion for Spatial Reasoning"
+  authors:
+    - name: Van-Minh Dang
+    - name: T.-S. Le
+      self: true
+  year: 2025
+  order: "08"
+  type: conference
+  venue: "ICCV Workshops, pp. 5410–5416"
+  doi: "10.1109/ICCVW69036.2025.00565"
+  selected: true
+
+- id: face-sr-2025
+  title: "Boosting Face Super-Resolution and Identification with Knowledge Distillation and Frequency Domain Loss"
+  authors:
+    - name: T.-S. Le
+      self: true
+    - name: Nguyen Phan Long Le
+  year: 2025
+  order: "09"
+  type: conference
+  venue: "ACIIDS, LNAI 15684, pp. 60–71"
+  doi: "10.1007/978-981-96-6005-6_5"
+  selected: false
+
+- id: multibranch-2025
+  title: "Boosting Lightweight Multi-branch Network by Integrating Segment, Skeleton, and Attribute Information"
+  authors:
+    - name: T.-S. Le
+      self: true
+    - name: Hai-Nam Vo-Hoang
+  year: 2025
+  order: "10"
+  type: conference
+  venue: "ACIIDS, LNAI 15684, pp. 100–114"
+  doi: "10.1007/978-981-96-6005-6_8"
+  selected: false
+
+- id: heritage-holes-2024
+  title: "Filling the Holes on 3D Heritage Object Surface Based on Automatic Segmentation Algorithm"
+  authors:
+    - name: Sinh Van Nguyen
+    - name: Son Thanh Le
+    - name: Minh Khai Tran
+    - name: T.-S. Le
+      self: true
+  year: 2024
+  order: "11"
+  type: journal
+  venue: "Expert Systems, 42(2)"
+  selected: false
+
+- id: adversarial-sr-lpr-2024
+  title: "Adversarial Training for Boosting Super-Resolution by Combination with License Plate Recognition"
+  authors:
+    - name: Ngo-Duc-Phuong Doan-Ngo
+    - name: T.-S. Le
+      self: true
+    - name: Nam Thoai
+  year: 2024
+  order: "12"
+  type: conference
+  venue: "Intelligence of Things, LNDECT 230, pp. 221–232"
+  doi: "10.1007/978-3-031-75596-5_21"
+  selected: false
+
+- id: human-parsing-2024
+  title: "From a General-Purpose Object-Detector to an Efficient Multi-Human Parsing Network"
+  authors:
+    - name: T.-S. Le
+      self: true
+    - name: Minh-Nhan Pham
+    - name: Vinh-Toan Nguyen-Phu
+  year: 2024
+  order: "13"
+  type: conference
+  venue: "ATC, pp. 857–862"
+  doi: "10.1109/ATC63255.2024.10908286"
+  selected: false
+
+- id: camera-nerf-2024
+  title: "Camera Calibration for Computer Graphics and Vision and Its Applications to Neural Radiance Fields"
+  authors:
+    - name: T.-S. Le
+      self: true
+    - name: Sinh Van Nguyen
+    - name: Minh Khai Tran
+    - name: Lam Duc Vu Nguyen
+  year: 2024
+  order: "14"
+  type: conference
+  venue: "ACIIDS, CCIS 2145, pp. 118–129"
+  doi: "10.1007/978-981-97-5934-7_11"
+  selected: false
+
+- id: liver-segmentation-2014
+  title: "Semi-automatic Liver Segmentation in CT Images Using Hybrid Level Method"
+  authors:
+    - name: Nhat Hung Dao
+    - name: T.-S. Le
+      self: true
+  year: 2014
+  order: "15"
+  type: journal
+  venue: "Vietnam Academy of Science and Technology Journal, 52(4A), pp. 335–346"
+  selected: false
+
+- id: car-backview-2014
+  title: "A Robust Approach for Detecting the Back-View of Cars from Images"
+  authors:
+    - name: Chi Kien Huynh
+    - name: T.-S. Le
+      self: true
+    - name: Minh Nhat Nguyen
+    - name: Kazuhiko Hamamoto
+  year: 2014
+  order: "16"
+  type: journal
+  venue: "Vietnam Academy of Science and Technology Journal, 52(4A), pp. 200–209"
+  selected: false
+
+- id: disparity-2009
+  title: "A New Coarse-To-Fine Method for Computing Disparity Images by Sampling Disparity Spaces"
+  authors:
+    - name: T.-S. Le
+      self: true
+  year: 2009
+  order: "17"
+  type: journal
+  venue: "IEEJ Transactions on Electronics, Information and Systems, pp. 103–111"
+  selected: false
+
+- id: road-profile-2009
+  title: "A New Approach for Stereo-based Road Profile Extraction"
+  authors:
+    - name: T.-S. Le
+      self: true
+  year: 2009
+  order: "18"
+  type: journal
+  venue: "Tokai University’s Transactions on Electronics and Information Technology, pp. 25–32"
+  selected: false

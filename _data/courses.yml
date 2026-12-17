@@ -1,0 +1,45 @@
+- code: CO3061
+  title: Introduction to Artificial Intelligence
+  title_vi: Nhập môn trí tuệ nhân tạo
+  path: /teaching/co3061/
+
+- code: CO3057
+  title: Digital Image Processing and Computer Vision
+  title_vi: Xử lý ảnh số và thị giác máy tính
+  path: /teaching/co3057/
+
+- code: CO3133
+  title: Deep Learning and Its Applications
+  title_vi: Học sâu và ứng dụng
+  path: /teaching/co3133/
+  url: https://ltsach.github.io/co3133/
+
+- code: CO3117
+  title: Machine Learning
+  title_vi: Học máy
+  path: /teaching/co3117/
+
+- code: CO3135
+  title: Programming for Artificial Intelligence and Data Science
+  title_vi: Lập trình cho trí tuệ nhân tạo và khoa học dữ liệu
+  path: /teaching/co3135/
+
+- code: CO3059
+  title: Computer Graphics
+  title_vi: Đồ họa máy tính
+  path: /teaching/co3059/
+
+- code: CO2003
+  title: Data Structures and Algorithms
+  title_vi: Cấu trúc dữ liệu và giải thuật
+  path: /teaching/co2003/
+
+- code: CO5177
+  title: Programming Foundation for Data Analysis and Visualization
+  title_vi: Nền tảng lập trình cho phân tích và trực quan dữ liệu
+  path: /teaching/co5177/
+
+- code: CO5085
+  title: Deep Learning and Applications in Computer Vision
+  title_vi: Học sâu và ứng dụng trong thị giác máy tính
+  path: /teaching/co5085/

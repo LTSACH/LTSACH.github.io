@@ -1,0 +1,12 @@
+{% assign profile = site.data.profile %}
+<header class="site-header">
+  <div class="bar wrap">
+    <a class="wordmark" href="{{ '/' | relative_url }}">{{ profile.name_en }}</a>
+    <input class="nav-toggle" id="nav-toggle" type="checkbox">
+    <label class="nav-button" for="nav-toggle">
+      <span class="open-label">Menu</span>
+      <span class="close-label">Close</span>
+    </label>
+    {% include navigation.html %}
+  </div>
+</header>

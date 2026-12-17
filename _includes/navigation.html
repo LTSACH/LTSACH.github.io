@@ -1,0 +1,17 @@
+{% assign current = page.url | remove: "index.html" %}
+{% if current == "" %}
+  {% assign current = "/" %}
+{% endif %}
+<nav class="site-nav" aria-label="Primary">
+  {% for item in site.data.navigation %}
+    {% assign active = false %}
+    {% if item.url == "/" %}
+      {% if current == "/" %}
+        {% assign active = true %}
+      {% endif %}
+    {% elsif current == item.url or current contains item.url %}
+      {% assign active = true %}
+    {% endif %}
+    <a href="{{ item.url | relative_url }}"{% if active %} aria-current="page"{% endif %}>{{ item.title }}</a>
+  {% endfor %}
+</nav>

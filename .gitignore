@@ -1,0 +1,13 @@
+.DS_Store
+recentcv/
+*.tex
+*.aux
+*.log
+*.pt
+*.pth
+*.zip
+.venv/
+_site/
+.jekyll-cache/
+.bundle/
+vendor/
